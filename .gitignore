@@ -7,16 +7,12 @@ dist/
 .eggs/
 
 # Virtual environments
-env/
-venv/
 .venv/
-ros2_env/
+venv/
 
-# Datasets & generated artifacts
-datasets/
+# Generated artifacts
 *.mcap
 *.rrd
-*.bag
 
 # Editor / OS
 .DS_Store

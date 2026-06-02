@@ -51,13 +51,30 @@ mcap info pusht.mcap        # inspect channels & message counts
 open -a Foxglove pusht.mcap # or: drag it into foxglove.dev
 ```
 
+### Visualize in Rerun
+
+For an immediate interactive timeline (no separate viewer file), there's a
+companion command backed by [Rerun](https://rerun.io):
+
+```bash
+pip install "lerobot-to-mcap[rerun]"
+
+# Open the live viewer on one episode
+lerobot-to-rerun lerobot/pusht --episode 0
+
+# Or write a standalone .rrd recording (headless)
+lerobot-to-rerun lerobot/pusht --episode 0 --save pusht.rrd
+```
+
 ### As a library
 
 ```python
-from lerobot_to_mcap import convert
+from lerobot_to_mcap import convert, visualize
 
 frames = convert("lerobot/pusht", "pusht.mcap", episodes=3)
 print(f"wrote {frames} frames")
+
+visualize("lerobot/pusht", episode=0, save="pusht.rrd")
 ```
 
 ## Options

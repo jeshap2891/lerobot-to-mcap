@@ -23,12 +23,16 @@ dependencies = [
     "pillow",
 ]
 
+[project.optional-dependencies]
+rerun = ["rerun-sdk"]
+
 [project.urls]
 Homepage = "https://github.com/jeshap2891/lerobot-to-mcap"
 Issues = "https://github.com/jeshap2891/lerobot-to-mcap/issues"
 
 [project.scripts]
 lerobot-to-mcap = "lerobot_to_mcap.cli:main"
+lerobot-to-rerun = "lerobot_to_mcap.rerun_cli:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/lerobot_to_mcap"]
