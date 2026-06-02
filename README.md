@@ -11,6 +11,11 @@ no clean off-the-shelf bridge between them — so when you want to *look* at wha
 a teleoperation episode actually recorded, frame by frame, you're stuck writing
 a one-off script. This is that script, generalized.
 
+![Frames from a PushT teleoperation episode](assets/preview.png)
+
+*Six frames from a `lerobot/pusht` episode — the camera observations that
+`lerobot-to-mcap` writes into the MCAP, alongside the state/action signals.*
+
 Point it at any dataset repo id and you get an MCAP with:
 
 - every image feature as a `foxglove.CompressedImage` topic (one per camera)
