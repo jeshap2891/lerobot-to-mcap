@@ -56,6 +56,13 @@ mcap info pusht.mcap        # inspect channels & message counts
 open -a Foxglove pusht.mcap # or: drag it into foxglove.dev
 ```
 
+![A PushT MCAP open in Foxglove](assets/foxglove.png)
+
+*The generated MCAP open in Foxglove: the `/observation/image` camera topic
+(top right), every numeric feature flattened into `/signals` and plotted over
+the episode timeline (center), and the decoded per-frame `/signals` values
+(bottom right).*
+
 ### Visualize in Rerun
 
 For an immediate interactive timeline (no separate viewer file), there's a
