@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "lerobot-to-mcap"
+version = "0.1.0"
+description = "Convert LeRobot datasets into MCAP files for Foxglove and other robotics log viewers."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Joe Shapiro" }]
+keywords = ["robotics", "lerobot", "mcap", "foxglove", "imitation-learning", "dataset"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "lerobot",
+    "foxglove-sdk",
+    "numpy",
+    "pillow",
+]
+
+[project.urls]
+Homepage = "https://github.com/jeshap2891/lerobot-to-mcap"
+Issues = "https://github.com/jeshap2891/lerobot-to-mcap/issues"
+
+[project.scripts]
+lerobot-to-mcap = "lerobot_to_mcap.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lerobot_to_mcap"]

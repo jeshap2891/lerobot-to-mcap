@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtual environments
+env/
+venv/
+.venv/
+ros2_env/
+
+# Datasets & generated artifacts
+datasets/
+*.mcap
+*.rrd
+*.bag
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
